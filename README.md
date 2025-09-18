@@ -21,5 +21,5 @@ $ conda activate mini-rag-app
 ## (Optional) Setup your command line interface for better readablility
 
 ```bash
-export PS1="\[\033[01;32m\]\u@\h:\w\n\[\033[00m\]\$ "
+export PS1="\[003[01;32m\]\u@\h:\w\n\[\003[00m\]\$ "
 ```
