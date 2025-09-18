@@ -23,3 +23,18 @@ $ conda activate mini-rag-app
 ```bash
 export PS1="\[003[01;32m\]\u@\h:\w\n\[\003[00m\]\$ "
 ```
+## Installation
+
+### Install the required packages
+
+```pash
+$ pip install -r requirements.txt
+```
+
+### Setup the environment variables
+
+```bash
+$ sc .env.example .env
+```
+
+Set you environment variable in the `.env` file. like `OPENAI_API_KEY` value
