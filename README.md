@@ -38,3 +38,13 @@ $ sc .env.example .env
 ```
 
 Set you environment variable in the `.env` file. like `OPENAI_API_KEY` value
+
+### Run the FastAPI server
+
+```bash
+$ uvicorn main:app --reload --host 0.0.0.0 --port 5000
+```
+
+### Postman Collection
+
+Dowload the Postman Collection from [\assets\mini-rag-app.postman_collection.json](\assets\mini-rag-app.postman_collection.json)

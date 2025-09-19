@@ -1,0 +1,47 @@
+{
+	"info": {
+		"_postman_id": "e64a60bb-2dfd-4a4d-af6d-632d5c15b999",
+		"name": "mini-rag-app",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48619141",
+		"_collection_link": "https://sohilareda511-9832090.postman.co/workspace/ed2897be-e463-4e17-871d-ece6ca1c4d8e/collection/48619141-e64a60bb-2dfd-4a4d-af6d-632d5c15b999?action=share&source=collection_link&creator=48619141"
+	},
+	"item": [
+		{
+			"name": "WelcomeRequest",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "app",
+			"value": ""
+		}
+	]
+}
