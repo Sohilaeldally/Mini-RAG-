@@ -11,7 +11,4 @@ data_router=APIRouter(
 async def upload_data(project_id:str,file:UploadFile,
                       app_settings:Settings=Depends(get_settings)):
     
-    is_valid=DataController().validate_uploaded_file(file=file)
-
-    return is_valid
-    
+   pass
