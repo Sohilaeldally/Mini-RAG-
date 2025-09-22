@@ -14,3 +14,4 @@ async def upload_data(project_id:str,file:UploadFile,
     is_valid=DataController().validate_uploaded_file(file=file)
 
     return is_valid
+    

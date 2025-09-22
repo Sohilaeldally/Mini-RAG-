@@ -6,3 +6,5 @@ class BaseController:
 
 
         self.app_settings=get_settings()
+
+
