@@ -6,7 +6,7 @@ import aiofiles
 import os
 from models import ResponseSignal
 import logging
-
+from .schemes.data import ProcessRequest
 logger=logging.getLogger("uvicorn.error")
 
 data_router=APIRouter(
@@ -54,3 +54,10 @@ async def upload_data(project_id:str,file:UploadFile,
 
             }
         )
+
+@data_router.post("/process/{project_id}")
+async def process_endpoint(file_id:str,processrequest:ProcessRequest):
+
+    file_id=processrequest.file_id
+
+    return file_id
